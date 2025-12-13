@@ -1,0 +1,105 @@
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    overflow-y: scroll; 
+    background-image: url('ultramarine2.png');
+    background-repeat: no-repeat;       
+    background-size: cover;             
+}
+
+
+#begin {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    color: white;
+
+    display: flex;       
+    align-items: center; 
+    padding: 0 20px;
+    box-sizing: border-box;
+    z-index: 999;
+}
+
+
+#logo_container {
+    margin-right: auto; 
+}
+
+
+#logo_image {
+    max-height: 40px;     
+    display: block;
+}
+
+
+
+.menu_container {
+    display: flex;          
+    justify-content: flex-start; 
+    align-items: center;
+    gap: 20px;              
+}
+
+
+.header_divs {
+    position: relative;  
+    height: 30px;
+    width: 170px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+#test {
+    position: fixed;
+    top: 60px; 
+    left: 0;
+    bottom: 0;
+    width: 70px;
+    background-color: black;
+    display: flex;       
+    align-items: center; 
+    box-sizing: border-box;
+}
+
+
+#main_content {
+    padding-top: 60px;  
+    padding-left: 70px; 
+}
+
+#menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#menu_img{
+    max-height: 60px;
+    height: auto;
+    width: auto;
+    display: block;
+}
+
+#main_content {
+    color:bisque;
+    position: absolute; 
+    top: 130px;      
+    left: 100px;     
+    right: 40px;       
+    bottom: 40px;      
+    background-color: #333333; 
+    opacity: 0.87; 
+    padding: 20px; 
+    display: block; 
+    width: auto; 
+    height: 700px; 
+    box-sizing: border-box;
+    word-spacing: 15px;
+}
