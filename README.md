@@ -1,12 +1,1 @@
-- 👋 Hi, I’m @BuhankaHleba616
-- 👀 I’m interested in knowledge
-- 🌱 I’m currently learning to coding
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me: bekzasarturlybekov616@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: im teenager
-
-<!---
-BuhankaHleba616/BuhankaHleba616 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Well, firstly, I want to say that I’m a newbie developer at the beginning of my journey. Honestly, I’m not sure whether I’ll give up after some time or not.
