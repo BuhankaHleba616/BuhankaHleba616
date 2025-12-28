@@ -176,3 +176,32 @@ body {
     gap: 100px;
     z-index: 1000;
 }
+
+
+#simple_modal_bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+}
+
+#simple_modal {
+    background: #222;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    color: bisque;
+    border-radius: 10px;
+    position: relative;
+}
+
+#close_modal {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    cursor: pointer;
+    font-size: 22px;
+}
