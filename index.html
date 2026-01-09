@@ -61,44 +61,50 @@
         <img src="tyran.png" alt="battle" id="img1" />
 
         <div
-          class="Waha_fraction"
-          id="Imperium"
-          data-lore="Импéриум Человечества — межзвёздная империя людей, охватывающая миллионы миров. Её правитель — божественный Император, восседающий на Золотом Троне."
-        >
-          Империум
-        </div>
+  class="Waha_fraction"
+  id="Imperium"
+  data-lore="Импéриум Человечества — межзвёздная империя людей, охватывающая миллионы миров. Её правитель — божественный Император, восседающий на Золотом Троне."
+>
+  <div class="fraction_title">Империум</div>
+  <div class="fraction_image"></div>
+</div>
 
-        <div
-          class="Waha_fraction"
-          id="Necrones"
-          data-lore="На протяжении шестидесяти миллионов лет некроны спали в глубинах своих гробниц. Теперь древние династии пробуждаются, неся гибель живым."
-        >
-          Некроны
-        </div>
+<div
+  class="Waha_fraction"
+  id="Necrones"
+  data-lore="На протяжении шестидесяти миллионов лет некроны спали в глубинах своих гробниц. Теперь древние династии пробуждаются, неся гибель живым."
+>
+  <div class="fraction_title">Некроны</div>
+  <div class="fraction_image"></div>
+</div>
 
-        <div
-          class="Waha_fraction"
-          id="Chaos"
-          data-lore="Хаос — это варп и его боги. Бесконечный океан психической энергии, развращающий материальный мир и разум живых существ."
-        >
-          Хаос
-        </div>
+<div
+  class="Waha_fraction"
+  id="Chaos"
+  data-lore="Хаос — это варп и его боги. Бесконечный океан психической энергии, развращающий материальный мир и разум живых существ."
+>
+  <div class="fraction_title">Хаос</div>
+  <div class="fraction_image"></div>
+</div>
 
-        <div
-          class="Waha_fraction"
-          id="Eldars"
-          data-lore="Эльдары — древняя раса, пережившая падение своей империи. Они выживают благодаря технологиям и психическим способностям."
-        >
-          Эльдары
-        </div>
+<div
+  class="Waha_fraction"
+  id="Eldars"
+  data-lore="Эльдары — древняя раса, пережившая падение своей империи. Они выживают благодаря технологиям и психическим способностям."
+>
+  <div class="fraction_title">Эльдары</div>
+  <div class="fraction_image"></div>
+</div>
 
-        <div
-          class="Waha_fraction"
-          id="Tyranids"
-          data-lore="Тираниды — биологический рой, пожирающий целые галактики. Они существуют лишь ради поглощения биомассы."
-        >
-          Тираниды
-        </div>
+<div
+  class="Waha_fraction"
+  id="Tyranids"
+  data-lore="Тираниды — биологический рой, пожирающий целые галактики. Они существуют лишь ради поглощения биомассы."
+>
+  <div class="fraction_title">Тираниды</div>
+  <div class="fraction_image"></div>
+</div>
+
       </section>
     </main>
 
@@ -108,56 +114,61 @@
     </footer>
 
     <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        document.getElementById("logo_container").onclick = () => {
-          location.reload();
-        };
+document.addEventListener("DOMContentLoaded", () => {
 
-        document.getElementById("main_div").onclick = () => {
-          document.getElementById("inf").scrollIntoView({ behavior: "smooth" });
-        };
+  document.getElementById("logo_container").onclick = () => {
+    location.reload();
+  };
 
-        const modalBg = document.createElement("div");
-        modalBg.id = "simple_modal_bg";
-        modalBg.innerHTML = `
-        <div id="simple_modal">
-            <span id="close_modal">×</span>
-            <h3 id="modal_title"></h3>
-            <p id="modal_text"></p>
-        </div>
-    `;
-        document.body.appendChild(modalBg);
+  document.getElementById("about_div").onclick = () => {
+    location.reload();
+  };
 
-        const modalTitle = document.getElementById("modal_title");
-        const modalText = document.getElementById("modal_text");
+  document.getElementById("main_div").onclick = () => {
+    location.reload();
+  };
 
-        const cards = document.querySelectorAll(".Waha_fraction");
+  document.getElementById("contacts_div").onclick = () => {
+    location.reload();
+  };
 
-        cards.forEach((card) => {
-          card.onmouseenter = () => {
-            card.style.transform = "scale(1.05)";
-          };
+  document.getElementById("menu_img").onclick = () => {
+    location.reload();
+  };
 
-          card.onmouseleave = () => {
-            card.style.transform = "scale(1)";
-          };
+  document.getElementById("main_div").onclick = () => {
+    document.getElementById("inf").scrollIntoView({ behavior: "smooth" });
+  };
 
-          card.onclick = () => {
-            modalBg.style.display = "flex";
-            modalTitle.textContent = card.textContent;
-            modalText.textContent = card.dataset.lore;
-          };
-        });
+  const modalBg = document.createElement("div");
+  modalBg.id = "simple_modal_bg";
+  modalBg.innerHTML = `
+    <div id="simple_modal">
+      <span id="close_modal">×</span>
+      <h3 id="modal_title"></h3>
+      <p id="modal_text"></p>
+    </div>
+  `;
+  document.body.appendChild(modalBg);
 
-        modalBg.onclick = (e) => {
-          if (
-            e.target.id === "simple_modal_bg" ||
-            e.target.id === "close_modal"
-          ) {
-            modalBg.style.display = "none";
-          }
-        };
-      });
-    </script>
+  const modalTitle = document.getElementById("modal_title");
+  const modalText = document.getElementById("modal_text");
+
+  document.querySelectorAll(".Waha_fraction").forEach(card => {
+    card.addEventListener("click", () => {
+      modalBg.style.display = "flex";
+      modalTitle.textContent = card.textContent.trim();
+      modalText.textContent = card.dataset.lore;
+    });
+  });
+
+  modalBg.addEventListener("click", e => {
+    if (e.target.id === "simple_modal_bg" || e.target.id === "close_modal") {
+      modalBg.style.display = "none";
+    }
+  });
+
+});
+</script>
   </body>
 </html>

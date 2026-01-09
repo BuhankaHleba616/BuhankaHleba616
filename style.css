@@ -1,31 +1,30 @@
 
 body {
-    background-color: black;
     margin: 0;
     padding: 0;
-    overflow-y: scroll;
-    background-image: url('ultramarine2.png');
+    overflow-y: auto;
+    background-color: black;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("ultramarine2.png");
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
-
 
 #begin {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 100%;
     height: 60px;
-
     background-color: black;
     color: white;
-
     display: flex;
     align-items: center;
     padding: 0 20px;
     box-sizing: border-box;
-
     z-index: 999;
 }
 
@@ -36,152 +35,153 @@ body {
 
 #logo_image {
     max-height: 40px;
-    display: block;
 }
-
 
 .header_divs {
     height: 30px;
     width: 170px;
-
     color: white;
-    text-align: center;
-    cursor: pointer;
-
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
 }
-
 
 #test {
     position: fixed;
     top: 60px;
     left: 0;
     bottom: 0;
-
     width: 70px;
     background-color: black;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     z-index: 998;
 }
 
 #menu_img {
     max-height: 60px;
-    display: block;
 }
 
-
 #main_content {
-    position: relative;
-
     margin-top: 130px;
     margin-left: 100px;
     margin-right: 40px;
-
-    height: auto;
     padding: 20px;
-
-    background-color: rgba(51, 51, 51, 0.87);
+    background-color: rgba(25,25,25,0.9);
     color: bisque;
-
     box-sizing: border-box;
-    word-spacing: 15px;
 }
-
 
 #inf {
     position: relative;
-    background-color: black;
     width: 100%;
     height: 500px;
     margin-top: 40px;
-    background-size: cover;
-    background-position: center;
-
     overflow: hidden;
 }
 
-
 #img1 {
     position: absolute;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    opacity: 0.6;
     z-index: 1;
-    opacity: 0.8;
 }
 
+/* === КАРТОЧКИ === */
 
 .Waha_fraction {
     position: absolute;
     width: 260px;
-    height: 140px;
-    padding: 15px;
-    background-color: rgba(80, 80, 80, 0.85);
+    height: 160px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 12px;
+    box-sizing: border-box;
+
+    background-color: rgba(35,35,35,0.92);
     color: bisque;
+
     border-radius: 10px;
-    box-shadow: 0 4px 15px black;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.9);
+
     cursor: pointer;
     z-index: 2;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .Waha_fraction:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px black;
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(0,0,0,1);
 }
 
+/* Позиции */
 
-#Imperium { 
-    top: 30px; 
-    left: 30px; 
+#Imperium {
+    top: 30px;
+    left: 30px;
 }
-#Eldars { 
-    top: 30px; 
-    right: 30px; 
+
+#Eldars {
+    top: 30px;
+    right: 30px;
 }
-#Chaos { 
-    bottom: 30px; 
-    left: 30px; 
+
+#Chaos {
+    bottom: 30px;
+    left: 30px;
 }
-#Necrones { 
-    bottom: 30px; 
-    right: 30px; 
+
+#Necrones {
+    bottom: 30px;
+    right: 30px;
 }
+
+/* ЦЕНТРАЛЬНАЯ — КЛЮЧЕВОЕ ИСПРАВЛЕНИЕ */
 #Tyranids {
     top: 180px;
     left: 50%;
     transform: translateX(-50%);
 }
 
+#Tyranids:hover {
+    transform: translateX(-50%) translateY(-6px);
+}
+
+/* === ФУТЕР === */
 
 #footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
+    position: relative;
     width: 100%;
-    height: 60px;
-    background-color: black;
-    color: antiquewhite;
+    height: 80px;
+    margin-top: 80px;
+
+    background-color: #0b0b0b;
+    color: #cfc6b8;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 100px;
-    z-index: 1000;
+    gap: 120px;
+
+    font-size: 14px;
+    border-top: 1px solid #222;
 }
 
+/* === МОДАЛКА === */
 
 #simple_modal_bg {
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,0.8);
+    background: rgba(0,0,0,0.85);
     display: none;
     align-items: center;
     justify-content: center;
@@ -189,7 +189,7 @@ body {
 }
 
 #simple_modal {
-    background: #222;
+    background: #1c1c1c;
     padding: 20px;
     width: 90%;
     max-width: 500px;
@@ -202,6 +202,40 @@ body {
     position: absolute;
     top: 8px;
     right: 12px;
-    cursor: pointer;
     font-size: 22px;
+    cursor: pointer;
+}
+
+
+.fraction_image {
+    width: 100%;
+    height: 100px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 6px;
+    opacity: 0.9;
+}
+
+
+#Imperium .fraction_image {
+    background-image: url("Imperium.jpg");
+}
+
+#Necrones .fraction_image {
+    background-image: url("necrones.jpg");
+}
+
+#Chaos .fraction_image {
+    background-image: url("chaos.jpg");
+}
+
+#Eldars .fraction_image {
+    background-image: url("eldars.jpg");
+}
+
+#Tyranids .fraction_image {
+    background-image: url("tyranids.jpg");
 }
