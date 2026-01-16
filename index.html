@@ -1,174 +1,96 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Warhammer 40000</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="War.png" type="image/x-icon" />
+    <title>Warhammer 40 000 — Фракции</title>
   </head>
 
   <body>
-    <header id="begin">
-      <div id="logo_container">
-        <img id="logo_image" src="War.png" alt="Warhammer Logo" />
+    <header>
+      <div class="nav">
+        <img id="header-logo" src="War.png" alt="Warhammer 40K" />
+        <strong>WARHAMMER 40K</strong>
+        <nav>
+          <button id="btnFactions">Main</button>
+          <button id="btnGalaxy">Не main</button>
+          <button class="support" id="btnSupport">SUPPORT</button>
+        </nav>
       </div>
-
-      <div class="header_divs" id="about_div">About (coming soon)</div>
-      <div class="header_divs" id="main_div">Main (coming soon)</div>
-      <div class="header_divs" id="contacts_div">Contacts (coming soon)</div>
     </header>
 
-    <div id="test">
-      <img id="menu_img" src="menu.png" alt="menu" />
-    </div>
+    <section class="hero">
+      <h1 id="fo">warhammer 40k</h1>
+    </section>
 
-    <main id="main_content">
-      <h1>Я придумал, что можно сюда впихнуть, и что я также осилю</h1>
+    <main>
+      <section id="factions">
+        <h2>Фракции</h2>
 
-      <h2>
-        Это 41 тысячелетие. Вот уже более ста веков Император недвижимо
-        восседает на Золотом Троне Терры. Он Повелитель Человечества и правит
-        миллионом миров благодаря мощи своих неисчислимых армий. Он — гниющий
-        полутруп, чьи незримые муки продлеваются загадочными устройствами Тёмной
-        Эры Технологий. Он — разлагающийся властелин Империума, которому каждый
-        день приносят в жертву тысячу душ. На крови и плоти человеческой стоит
-        сам Империум. Даже в своём нынешнем состоянии, Император продолжает свою
-        вечную бдительность. Могучие флоты пересекают кишащие демонами миазмы
-        варпа, единственный путь между далёкими звёздами, их путь освещён светом
-        Астрономикона, психическим проявлением воли Императора. Огромные армии
-        сражаются во имя Его на бесчисленных мирах. Величайшие среди Его солдат
-        — Адептус Астартес, космические десантники, супер-воины, созданные с
-        помощью биоинженерии. Их братья по оружию — это полки Имперской Гвардии
-        и бесчисленные планетарные силы обороны, всевидящая Инквизиция и
-        техножрецы Адептус Механикус. Здесь названы лишь немногие. Но даже всего
-        этого множества едва хватает, чтобы сдерживать вездесущие угрозы для
-        человечества: пришельцев, еретиков, мутантов и гораздо, гораздо худшие
-        вещи. Быть человеком в такие времена — значит быть одним из бесчисленных
-        миллиардов. Жить при самом жестоком и кровавом режиме, какой только
-        можно вообразить. И перед вами история о тех временах. Если осмелитесь,
-        вы сможете прочувствовать, какова жизнь во вселенной в эту тёмную и
-        ужасную эпоху, где вы не найдёте покоя или надежды. Если вы хотите
-        отправиться в это приключение, тогда настройтесь на него. Забудьте о
-        силе технологий, науке и банальной человечности. Забудьте о
-        напророченном прогрессе и общем взаимопонимании, ибо нет мира среди
-        звёзд, а есть лишь вечность резни и бойни под хохот кровожадных богов.
-        Однако вселенная огромна, и, что бы ни случилось, никто не заметит
-        вашего исчезновения...
-      </h2>
+        <div class="grid">
+          <div class="card" data-faction="imperium">
+            <img src="Battle.jpg" />
+            <div class="card-content">Империум</div>
+          </div>
+          <div class="card" data-faction="chaos">
+            <img src="chaos.jpg" />
+            <div class="card-content">Хаос</div>
+          </div>
+          <div class="card" data-faction="tau">
+            <img src="tau.jpg" />
+            <div class="card-content">Тау</div>
+          </div>
+          <div class="card" data-faction="necrons">
+            <img src="necrones.jpg" />
+            <div class="card-content">Некроны</div>
+          </div>
+          <div class="card" data-faction="orks">
+            <img src="orks.jpg" />
+            <div class="card-content">Орки</div>
+          </div>
+          <div class="card" data-faction="eldar">
+            <img src="eldars.jpg" />
+            <div class="card-content">Аэльдари</div>
+          </div>
+          <div class="card" data-faction="tyranids">
+            <img src="tyranids.jpg" />
+            <div class="card-content">Тираниды</div>
+          </div>
+        </div>
+      </section>
 
-      <section id="inf">
-        <img src="tyran.png" alt="battle" id="img1" />
-
-        <div
-  class="Waha_fraction"
-  id="Imperium"
-  data-lore="Импéриум Человечества — межзвёздная империя людей, охватывающая миллионы миров. Её правитель — божественный Император, восседающий на Золотом Троне."
->
-  <div class="fraction_title">Империум</div>
-  <div class="fraction_image"></div>
-</div>
-
-<div
-  class="Waha_fraction"
-  id="Necrones"
-  data-lore="На протяжении шестидесяти миллионов лет некроны спали в глубинах своих гробниц. Теперь древние династии пробуждаются, неся гибель живым."
->
-  <div class="fraction_title">Некроны</div>
-  <div class="fraction_image"></div>
-</div>
-
-<div
-  class="Waha_fraction"
-  id="Chaos"
-  data-lore="Хаос — это варп и его боги. Бесконечный океан психической энергии, развращающий материальный мир и разум живых существ."
->
-  <div class="fraction_title">Хаос</div>
-  <div class="fraction_image"></div>
-</div>
-
-<div
-  class="Waha_fraction"
-  id="Eldars"
-  data-lore="Эльдары — древняя раса, пережившая падение своей империи. Они выживают благодаря технологиям и психическим способностям."
->
-  <div class="fraction_title">Эльдары</div>
-  <div class="fraction_image"></div>
-</div>
-
-<div
-  class="Waha_fraction"
-  id="Tyranids"
-  data-lore="Тираниды — биологический рой, пожирающий целые галактики. Они существуют лишь ради поглощения биомассы."
->
-  <div class="fraction_title">Тираниды</div>
-  <div class="fraction_image"></div>
-</div>
-
+      <section id="galaxy">
+        <h2>Галактика</h2>
+        <img id="yu" src="galaxy.jpg" />
       </section>
     </main>
 
-    <footer id="footer">
-      <div>+00000000000</div>
-      <div>Wewillstealallyourcash@gmail.com</div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-nav left">
+          <button id="footerHome">Main</button>
+          <button id="footerContacts">Contacts</button>
+        </div>
+
+        <div class="footer-nav right">
+          <button id="footerAbout">About</button>
+          <button id="footerPolicy">Не About</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">©2026 made by Turlybekov Bekzhasar</div>
     </footer>
 
-    <script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  document.getElementById("logo_container").onclick = () => {
-    location.reload();
-  };
-
-  document.getElementById("about_div").onclick = () => {
-    location.reload();
-  };
-
-  document.getElementById("main_div").onclick = () => {
-    location.reload();
-  };
-
-  document.getElementById("contacts_div").onclick = () => {
-    location.reload();
-  };
-
-  document.getElementById("menu_img").onclick = () => {
-    location.reload();
-  };
-
-  document.getElementById("main_div").onclick = () => {
-    document.getElementById("inf").scrollIntoView({ behavior: "smooth" });
-  };
-
-  const modalBg = document.createElement("div");
-  modalBg.id = "simple_modal_bg";
-  modalBg.innerHTML = `
-    <div id="simple_modal">
-      <span id="close_modal">×</span>
-      <h3 id="modal_title"></h3>
-      <p id="modal_text"></p>
+    <div id="modal" class="modal">
+      <div class="modal-box">
+        <span class="close" id="closeModal">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <img id="modalImg" />
+        <p id="modalText"></p>
+      </div>
     </div>
-  `;
-  document.body.appendChild(modalBg);
 
-  const modalTitle = document.getElementById("modal_title");
-  const modalText = document.getElementById("modal_text");
-
-  document.querySelectorAll(".Waha_fraction").forEach(card => {
-    card.addEventListener("click", () => {
-      modalBg.style.display = "flex";
-      modalTitle.textContent = card.textContent.trim();
-      modalText.textContent = card.dataset.lore;
-    });
-  });
-
-  modalBg.addEventListener("click", e => {
-    if (e.target.id === "simple_modal_bg" || e.target.id === "close_modal") {
-      modalBg.style.display = "none";
-    }
-  });
-
-});
-</script>
+    <script src="source.js"></script>
   </body>
 </html>
